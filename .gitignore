@@ -1,0 +1,16 @@
+bin/
+lib/*.jar
+*.log
+*.class
+.vscode/
+.DS_Store
+
+out/
+.vscode/
+*.class
+*.log
+
+out/
+.vscode/
+*.class
+*.log
